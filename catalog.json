@@ -1,0 +1,2815 @@
+{
+  "name": "AiSkills MegaPack",
+  "version": "0.2.0-root",
+  "stats": {
+    "existing": 16,
+    "initialDraft": 117,
+    "verifiedUpstream": 89,
+    "relatedUpstream": 7,
+    "unresolved": 44,
+    "total": 273
+  },
+  "sources": {
+    "Superpowers": "https://github.com/obra/superpowers",
+    "Anthropic": "https://github.com/anthropics/skills",
+    "OpenAI": "https://github.com/openai/skills",
+    "Vercel": "https://github.com/vercel-labs/agent-skills",
+    "Addy Osmani": "https://github.com/addyosmani/agent-skills",
+    "UI/UX Pro Max": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "Awesome Agent Skills": "https://github.com/VoltAgent/awesome-agent-skills",
+    "Trail of Bits": "https://github.com/trailofbits/skills",
+    "Skills.sh": "https://skills.sh"
+  },
+  "entries": [
+    {
+      "name": "AutoDev",
+      "category": "Разработка и программирование",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "Автоматизированная разработка",
+      "path": "AutoDev/SKILL.md"
+    },
+    {
+      "name": "DevFactory",
+      "category": "Разработка и программирование",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Координация ролей разработчиков",
+      "path": "DevFactory/SKILL.md"
+    },
+    {
+      "name": "CodeDoctor",
+      "category": "Разработка и программирование",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Восстановление кода",
+      "path": "CodeDoctor/SKILL.md"
+    },
+    {
+      "name": "CodeEvolution",
+      "category": "Разработка и программирование",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Пошаговое улучшение",
+      "path": "CodeEvolution/SKILL.md"
+    },
+    {
+      "name": "ArchitecturePRO",
+      "category": "Разработка и программирование",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Архитектура",
+      "path": "ArchitecturePRO/SKILL.md"
+    },
+    {
+      "name": "ProjectRescue",
+      "category": "Разработка и программирование",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Восстановление проектов",
+      "path": "ProjectRescue/SKILL.md"
+    },
+    {
+      "name": "SmartMerge",
+      "category": "Разработка и программирование",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Объединение проектов",
+      "path": "SmartMerge/SKILL.md"
+    },
+    {
+      "name": "VersionMaster",
+      "category": "Разработка и программирование",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Миграции",
+      "path": "VersionMaster/SKILL.md"
+    },
+    {
+      "name": "CrossPlatform",
+      "category": "Разработка и программирование",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Кроссплатформенность",
+      "path": "CrossPlatform/SKILL.md"
+    },
+    {
+      "name": "brainstorming",
+      "category": "Разработка и программирование",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Superpowers",
+      "upstream": {
+        "folder": "Superpowers",
+        "source": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/brainstorming/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/SKILL.md"
+      }
+    },
+    {
+      "name": "writing-plans",
+      "category": "Разработка и программирование",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Superpowers",
+      "upstream": {
+        "folder": "Superpowers",
+        "source": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/writing-plans/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans/SKILL.md"
+      }
+    },
+    {
+      "name": "executing-plans",
+      "category": "Разработка и программирование",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Superpowers",
+      "upstream": {
+        "folder": "Superpowers",
+        "source": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/executing-plans/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/executing-plans/SKILL.md"
+      }
+    },
+    {
+      "name": "subagent-driven-development",
+      "category": "Разработка и программирование",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Superpowers",
+      "upstream": {
+        "folder": "Superpowers",
+        "source": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/subagent-driven-development/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/subagent-driven-development/SKILL.md"
+      }
+    },
+    {
+      "name": "dispatching-parallel-agents",
+      "category": "Разработка и программирование",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Superpowers",
+      "upstream": {
+        "folder": "Superpowers",
+        "source": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/dispatching-parallel-agents/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/dispatching-parallel-agents/SKILL.md"
+      }
+    },
+    {
+      "name": "using-git-worktrees",
+      "category": "Разработка и программирование",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Superpowers",
+      "upstream": {
+        "folder": "Superpowers",
+        "source": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/using-git-worktrees/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-git-worktrees/SKILL.md"
+      }
+    },
+    {
+      "name": "finishing-a-development-branch",
+      "category": "Разработка и программирование",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Superpowers",
+      "upstream": {
+        "folder": "Superpowers",
+        "source": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/finishing-a-development-branch/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/finishing-a-development-branch/SKILL.md"
+      }
+    },
+    {
+      "name": "BugHunter",
+      "category": "Тестирование и качество",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Поиск и исправление ошибок",
+      "path": "BugHunter/SKILL.md"
+    },
+    {
+      "name": "InfinitePolish",
+      "category": "Тестирование и качество",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Ограниченные циклы улучшений",
+      "path": "InfinitePolish/SKILL.md"
+    },
+    {
+      "name": "QualityGate",
+      "category": "Тестирование и качество",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Критерии готовности",
+      "path": "QualityGate/SKILL.md"
+    },
+    {
+      "name": "AntiBreak",
+      "category": "Тестирование и качество",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Сохранение функционала",
+      "path": "AntiBreak/SKILL.md"
+    },
+    {
+      "name": "ZeroPlaceholder",
+      "category": "Тестирование и качество",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Поиск заглушек",
+      "path": "ZeroPlaceholder/SKILL.md"
+    },
+    {
+      "name": "AutoTester",
+      "category": "Тестирование и качество",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Автотесты",
+      "path": "AutoTester/SKILL.md"
+    },
+    {
+      "name": "RegressionGuard",
+      "category": "Тестирование и качество",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Проверка регрессий",
+      "path": "RegressionGuard/SKILL.md"
+    },
+    {
+      "name": "CompatibilityGuard",
+      "category": "Тестирование и качество",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Совместимость",
+      "path": "CompatibilityGuard/SKILL.md"
+    },
+    {
+      "name": "DeepInspector",
+      "category": "Тестирование и качество",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Анализ проекта",
+      "path": "DeepInspector/SKILL.md"
+    },
+    {
+      "name": "RealityCheck",
+      "category": "Тестирование и качество",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Проверка заявлений о работе",
+      "path": "RealityCheck/SKILL.md"
+    },
+    {
+      "name": "SecurityTester",
+      "category": "Тестирование и качество",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "Защитные проверки",
+      "path": "SecurityTester/SKILL.md"
+    },
+    {
+      "name": "SlopConveyor",
+      "category": "Тестирование и качество",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "Измеримые итерации",
+      "path": "SlopConveyor/SKILL.md"
+    },
+    {
+      "name": "systematic-debugging",
+      "category": "Тестирование и качество",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Superpowers, Anthropic, Addy Osmani",
+      "upstream": {
+        "folder": "Superpowers",
+        "source": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/systematic-debugging/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging/SKILL.md"
+      }
+    },
+    {
+      "name": "test-driven-development",
+      "category": "Тестирование и качество",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Superpowers, Anthropic, Addy Osmani",
+      "upstream": {
+        "folder": "Superpowers",
+        "source": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/test-driven-development/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development/SKILL.md"
+      }
+    },
+    {
+      "name": "verification-before-completion",
+      "category": "Тестирование и качество",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Superpowers, Anthropic, Addy Osmani",
+      "upstream": {
+        "folder": "Superpowers",
+        "source": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/verification-before-completion/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md"
+      }
+    },
+    {
+      "name": "requesting-code-review",
+      "category": "Тестирование и качество",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Superpowers, Anthropic, Addy Osmani",
+      "upstream": {
+        "folder": "Superpowers",
+        "source": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/requesting-code-review/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/requesting-code-review/SKILL.md"
+      }
+    },
+    {
+      "name": "receiving-code-review",
+      "category": "Тестирование и качество",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Superpowers, Anthropic, Addy Osmani",
+      "upstream": {
+        "folder": "Superpowers",
+        "source": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/receiving-code-review/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/receiving-code-review/SKILL.md"
+      }
+    },
+    {
+      "name": "webapp-testing",
+      "category": "Тестирование и качество",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Superpowers, Anthropic, Addy Osmani",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/webapp-testing/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/SKILL.md"
+      }
+    },
+    {
+      "name": "code-review-and-quality",
+      "category": "Тестирование и качество",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Superpowers, Anthropic, Addy Osmani",
+      "upstream": {
+        "folder": "AddyOsmaniSkills",
+        "source": "addyosmani/agent-skills",
+        "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "path": "skills/code-review-and-quality/SKILL.md",
+        "url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/code-review-and-quality/SKILL.md"
+      }
+    },
+    {
+      "name": "Interface",
+      "category": "Дизайн и интерфейсы",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "GUI",
+      "path": "Interface/SKILL.md"
+    },
+    {
+      "name": "PaintPRO",
+      "category": "Дизайн и интерфейсы",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "Графика",
+      "path": "PaintPRO/SKILL.md"
+    },
+    {
+      "name": "PixelMaster",
+      "category": "Дизайн и интерфейсы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Пиксель-арт",
+      "path": "PixelMaster/SKILL.md"
+    },
+    {
+      "name": "BrandStudio",
+      "category": "Дизайн и интерфейсы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Брендинг",
+      "path": "BrandStudio/SKILL.md"
+    },
+    {
+      "name": "MotionPRO",
+      "category": "Дизайн и интерфейсы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Анимации",
+      "path": "MotionPRO/SKILL.md"
+    },
+    {
+      "name": "InterfaceDoctor",
+      "category": "Дизайн и интерфейсы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Исправление UI",
+      "path": "InterfaceDoctor/SKILL.md"
+    },
+    {
+      "name": "HumanTouch",
+      "category": "Дизайн и интерфейсы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Индивидуальный стиль",
+      "path": "HumanTouch/SKILL.md"
+    },
+    {
+      "name": "AppDesigner",
+      "category": "Дизайн и интерфейсы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Дизайн приложений",
+      "path": "AppDesigner/SKILL.md"
+    },
+    {
+      "name": "WebDesigner",
+      "category": "Дизайн и интерфейсы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Дизайн сайтов",
+      "path": "WebDesigner/SKILL.md"
+    },
+    {
+      "name": "ThemeFactory",
+      "category": "Дизайн и интерфейсы",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "Темы и шаблоны",
+      "path": "ThemeFactory/SKILL.md"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "category": "Дизайн и интерфейсы",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "UI/UX Pro Max, Anthropic, OpenAI, Vercel, Addy Osmani",
+      "upstream": {
+        "folder": "UIUXProMaxSkills",
+        "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "sha": "d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f",
+        "path": ".claude/skills/ui-ux-pro-max/SKILL.md",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f/.claude/skills/ui-ux-pro-max/SKILL.md"
+      }
+    },
+    {
+      "name": "frontend-design",
+      "category": "Дизайн и интерфейсы",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "UI/UX Pro Max, Anthropic, OpenAI, Vercel, Addy Osmani",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/frontend-design/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design/SKILL.md"
+      }
+    },
+    {
+      "name": "frontend-ui-engineering",
+      "category": "Дизайн и интерфейсы",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "UI/UX Pro Max, Anthropic, OpenAI, Vercel, Addy Osmani",
+      "upstream": {
+        "folder": "AddyOsmaniSkills",
+        "source": "addyosmani/agent-skills",
+        "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "path": "skills/frontend-ui-engineering/SKILL.md",
+        "url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/frontend-ui-engineering/SKILL.md"
+      }
+    },
+    {
+      "name": "canvas-design",
+      "category": "Дизайн и интерфейсы",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "UI/UX Pro Max, Anthropic, OpenAI, Vercel, Addy Osmani",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/canvas-design/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/canvas-design/SKILL.md"
+      }
+    },
+    {
+      "name": "algorithmic-art",
+      "category": "Дизайн и интерфейсы",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "UI/UX Pro Max, Anthropic, OpenAI, Vercel, Addy Osmani",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/algorithmic-art/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/algorithmic-art/SKILL.md"
+      }
+    },
+    {
+      "name": "theme-factory",
+      "category": "Дизайн и интерфейсы",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "UI/UX Pro Max, Anthropic, OpenAI, Vercel, Addy Osmani",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/theme-factory/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/theme-factory/SKILL.md"
+      }
+    },
+    {
+      "name": "brand-guidelines",
+      "category": "Дизайн и интерфейсы",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "UI/UX Pro Max, Anthropic, OpenAI, Vercel, Addy Osmani",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/brand-guidelines/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/brand-guidelines/SKILL.md"
+      }
+    },
+    {
+      "name": "web-design-guidelines",
+      "category": "Дизайн и интерфейсы",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "UI/UX Pro Max, Anthropic, OpenAI, Vercel, Addy Osmani",
+      "upstream": {
+        "folder": "VercelSkills",
+        "source": "vercel-labs/agent-skills",
+        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+        "path": "skills/web-design-guidelines/SKILL.md",
+        "url": "https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/web-design-guidelines/SKILL.md"
+      }
+    },
+    {
+      "name": "figma",
+      "category": "Дизайн и интерфейсы",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "UI/UX Pro Max, Anthropic, OpenAI, Vercel, Addy Osmani",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/figma/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma/SKILL.md"
+      }
+    },
+    {
+      "name": "figma-implement-design",
+      "category": "Дизайн и интерфейсы",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "UI/UX Pro Max, Anthropic, OpenAI, Vercel, Addy Osmani",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/figma-implement-design/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-implement-design/SKILL.md"
+      }
+    },
+    {
+      "name": "figma-generate-design",
+      "category": "Дизайн и интерфейсы",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "UI/UX Pro Max, Anthropic, OpenAI, Vercel, Addy Osmani",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/figma-generate-design/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-design/SKILL.md"
+      }
+    },
+    {
+      "name": "figma-generate-library",
+      "category": "Дизайн и интерфейсы",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "UI/UX Pro Max, Anthropic, OpenAI, Vercel, Addy Osmani",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/figma-generate-library/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/figma-generate-library/SKILL.md"
+      }
+    },
+    {
+      "name": "accessibility-engineering",
+      "category": "Дизайн и интерфейсы",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "UI/UX Pro Max, Anthropic, OpenAI, Vercel, Addy Osmani",
+      "upstream": {
+        "folder": "AddyOsmaniSkills",
+        "source": "addyosmani/agent-skills",
+        "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "path": "skills/accessibility-engineering/SKILL.md",
+        "url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/accessibility-engineering/SKILL.md"
+      }
+    },
+    {
+      "name": "WebStudioPRO",
+      "category": "Сайты и API",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Full-stack",
+      "path": "WebStudioPRO/SKILL.md"
+    },
+    {
+      "name": "PHPEncrypt",
+      "category": "Сайты и API",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "Минификация собственного PHP",
+      "path": "PHPEncrypt/SKILL.md"
+    },
+    {
+      "name": "APIConnector",
+      "category": "Сайты и API",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "Интеграции API",
+      "path": "APIConnector/SKILL.md"
+    },
+    {
+      "name": "DatabaseMaster",
+      "category": "Сайты и API",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Базы данных",
+      "path": "DatabaseMaster/SKILL.md"
+    },
+    {
+      "name": "BotMaster",
+      "category": "Сайты и API",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Боты",
+      "path": "BotMaster/SKILL.md"
+    },
+    {
+      "name": "MCPMaster",
+      "category": "Сайты и API",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "MCP-интеграции",
+      "path": "MCPMaster/SKILL.md"
+    },
+    {
+      "name": "BackendMaster",
+      "category": "Сайты и API",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "Бэкенд",
+      "path": "BackendMaster/SKILL.md"
+    },
+    {
+      "name": "NoDatabase",
+      "category": "Сайты и API",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "Файловое хранение",
+      "path": "NoDatabase/SKILL.md"
+    },
+    {
+      "name": "react-best-practices",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "VercelSkills",
+        "source": "vercel-labs/agent-skills",
+        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+        "path": "skills/react-best-practices/SKILL.md",
+        "url": "https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/react-best-practices/SKILL.md"
+      }
+    },
+    {
+      "name": "next-best-practices",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "next-cache-components",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "next-upgrade",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "composition-patterns",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "VercelSkills",
+        "source": "vercel-labs/agent-skills",
+        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+        "path": "skills/composition-patterns/SKILL.md",
+        "url": "https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/composition-patterns/SKILL.md"
+      }
+    },
+    {
+      "name": "web-artifacts-builder",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/web-artifacts-builder/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/web-artifacts-builder/SKILL.md"
+      }
+    },
+    {
+      "name": "api-and-interface-design",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AddyOsmaniSkills",
+        "source": "addyosmani/agent-skills",
+        "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "path": "skills/api-and-interface-design/SKILL.md",
+        "url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/api-and-interface-design/SKILL.md"
+      }
+    },
+    {
+      "name": "angular-developer",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "angular-new-app",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "aspnet-core",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/aspnet-core/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/aspnet-core/SKILL.md"
+      }
+    },
+    {
+      "name": "mcp-builder",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/mcp-builder/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/mcp-builder/SKILL.md"
+      }
+    },
+    {
+      "name": "postgres-best-practices",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "mongodb-schema-design",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "mongodb-query-optimizer",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "redis-core",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "neon-postgres",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "modern-python",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "TrailOfBitsSkills",
+        "source": "trailofbits/skills",
+        "sha": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "path": "plugins/modern-python/skills/modern-python/SKILL.md",
+        "related": false,
+        "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/modern-python/skills/modern-python/SKILL.md"
+      }
+    },
+    {
+      "name": "source-driven-development",
+      "category": "Сайты и API",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AddyOsmaniSkills",
+        "source": "addyosmani/agent-skills",
+        "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "path": "skills/source-driven-development/SKILL.md",
+        "url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/source-driven-development/SKILL.md"
+      }
+    },
+    {
+      "name": "APKMaster",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "Android",
+      "path": "APKMaster/SKILL.md"
+    },
+    {
+      "name": "EXEMaster",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Windows",
+      "path": "EXEMaster/SKILL.md"
+    },
+    {
+      "name": "MobileOptimize",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Оптимизация мобильных приложений",
+      "path": "MobileOptimize/SKILL.md"
+    },
+    {
+      "name": "AppTester",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Тестирование приложений",
+      "path": "AppTester/SKILL.md"
+    },
+    {
+      "name": "BuildMaster",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Сборка",
+      "path": "BuildMaster/SKILL.md"
+    },
+    {
+      "name": "AutoUpdate",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Обновления",
+      "path": "AutoUpdate/SKILL.md"
+    },
+    {
+      "name": "ResourceSaver",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Экономия ресурсов",
+      "path": "ResourceSaver/SKILL.md"
+    },
+    {
+      "name": "AppConverter",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "Конвертация сайтов",
+      "path": "AppConverter/SKILL.md"
+    },
+    {
+      "name": "winui-app",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/winui-app/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/winui-app/SKILL.md"
+      }
+    },
+    {
+      "name": "building-native-ui",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "related-upstream",
+      "sources": "OpenAI, Awesome Agent Skills",
+      "upstream": {
+        "folder": "ExpoSkills",
+        "source": "expo/skills",
+        "sha": "1223b9b2e3e2081f6728369472601990515d9c58",
+        "path": "plugins/expo/skills/expo-native-ui/SKILL.md",
+        "related": true,
+        "url": "https://github.com/expo/skills/blob/1223b9b2e3e2081f6728369472601990515d9c58/plugins/expo/skills/expo-native-ui/SKILL.md"
+      }
+    },
+    {
+      "name": "expo-api-routes",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "expo-cicd-workflows",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "related-upstream",
+      "sources": "OpenAI, Awesome Agent Skills",
+      "upstream": {
+        "folder": "ExpoSkills",
+        "source": "expo/skills",
+        "sha": "1223b9b2e3e2081f6728369472601990515d9c58",
+        "path": "plugins/expo/skills/eas-workflows/SKILL.md",
+        "related": true,
+        "url": "https://github.com/expo/skills/blob/1223b9b2e3e2081f6728369472601990515d9c58/plugins/expo/skills/eas-workflows/SKILL.md"
+      }
+    },
+    {
+      "name": "expo-deployment",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "expo-dev-client",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Awesome Agent Skills",
+      "upstream": {
+        "folder": "ExpoSkills",
+        "source": "expo/skills",
+        "sha": "1223b9b2e3e2081f6728369472601990515d9c58",
+        "path": "plugins/expo/skills/expo-dev-client/SKILL.md",
+        "url": "https://github.com/expo/skills/blob/1223b9b2e3e2081f6728369472601990515d9c58/plugins/expo/skills/expo-dev-client/SKILL.md"
+      }
+    },
+    {
+      "name": "expo-tailwind-setup",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "expo-ui-jetpack-compose",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "expo-ui-swift-ui",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "native-data-fetching",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "related-upstream",
+      "sources": "OpenAI, Awesome Agent Skills",
+      "upstream": {
+        "folder": "ExpoSkills",
+        "source": "expo/skills",
+        "sha": "1223b9b2e3e2081f6728369472601990515d9c58",
+        "path": "plugins/expo/skills/expo-data-fetching/SKILL.md",
+        "related": true,
+        "url": "https://github.com/expo/skills/blob/1223b9b2e3e2081f6728369472601990515d9c58/plugins/expo/skills/expo-data-fetching/SKILL.md"
+      }
+    },
+    {
+      "name": "upgrading-expo",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "related-upstream",
+      "sources": "OpenAI, Awesome Agent Skills",
+      "upstream": {
+        "folder": "ExpoSkills",
+        "source": "expo/skills",
+        "sha": "1223b9b2e3e2081f6728369472601990515d9c58",
+        "path": "plugins/expo/skills/expo-upgrade/SKILL.md",
+        "related": true,
+        "url": "https://github.com/expo/skills/blob/1223b9b2e3e2081f6728369472601990515d9c58/plugins/expo/skills/expo-upgrade/SKILL.md"
+      }
+    },
+    {
+      "name": "use-dom",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "related-upstream",
+      "sources": "OpenAI, Awesome Agent Skills",
+      "upstream": {
+        "folder": "ExpoSkills",
+        "source": "expo/skills",
+        "sha": "1223b9b2e3e2081f6728369472601990515d9c58",
+        "path": "plugins/expo/skills/expo-dom/SKILL.md",
+        "related": true,
+        "url": "https://github.com/expo/skills/blob/1223b9b2e3e2081f6728369472601990515d9c58/plugins/expo/skills/expo-dom/SKILL.md"
+      }
+    },
+    {
+      "name": "react-native-best-practices",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "related-upstream",
+      "sources": "OpenAI, Awesome Agent Skills",
+      "upstream": {
+        "folder": "VercelSkills",
+        "source": "vercel-labs/agent-skills",
+        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+        "path": "skills/react-native-skills/SKILL.md",
+        "related": true,
+        "url": "https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/react-native-skills/SKILL.md"
+      }
+    },
+    {
+      "name": "upgrading-react-native",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "flutter-architecting-apps",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "flutter-building-layouts",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "flutter-building-plugins",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "flutter-animating-apps",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "flutter-testing-apps",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "flutter-reducing-app-size",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "flutter-theming-apps",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "flutter-managing-state",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "flutter-caching-data",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "flutter-building-forms",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "flutter-working-with-databases",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "flutter-localizing-apps",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "flutter-adding-home-screen-widgets",
+      "category": "Мобильные и компьютерные приложения",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Awesome Agent Skills"
+    },
+    {
+      "name": "Replica",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "Независимое воспроизведение механик по референсам",
+      "path": "Replica/SKILL.md"
+    },
+    {
+      "name": "GameMaster",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Игры",
+      "path": "GameMaster/SKILL.md"
+    },
+    {
+      "name": "PhysicsPRO",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Игровая физика",
+      "path": "PhysicsPRO/SKILL.md"
+    },
+    {
+      "name": "WorldForge",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Миры",
+      "path": "WorldForge/SKILL.md"
+    },
+    {
+      "name": "RobloxStudioPRO",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Roblox Studio",
+      "path": "RobloxStudioPRO/SKILL.md"
+    },
+    {
+      "name": "GameBalance",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Баланс",
+      "path": "GameBalance/SKILL.md"
+    },
+    {
+      "name": "NPCIntelligence",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Поведение NPC",
+      "path": "NPCIntelligence/SKILL.md"
+    },
+    {
+      "name": "PluginMaster",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Плагины Minecraft",
+      "path": "PluginMaster/SKILL.md"
+    },
+    {
+      "name": "MinecraftModMaster",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Моды",
+      "path": "MinecraftModMaster/SKILL.md"
+    },
+    {
+      "name": "TextureForge",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Текстуры",
+      "path": "TextureForge/SKILL.md"
+    },
+    {
+      "name": "ShaderMaster",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Шейдеры",
+      "path": "ShaderMaster/SKILL.md"
+    },
+    {
+      "name": "AnimationPRO",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Анимации",
+      "path": "AnimationPRO/SKILL.md"
+    },
+    {
+      "name": "GameOptimize",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Оптимизация FPS",
+      "path": "GameOptimize/SKILL.md"
+    },
+    {
+      "name": "MultiplayerMaster",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Мультиплеер",
+      "path": "MultiplayerMaster/SKILL.md"
+    },
+    {
+      "name": "TerrainMaster",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Ландшафт",
+      "path": "TerrainMaster/SKILL.md"
+    },
+    {
+      "name": "GameUI",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Игровые интерфейсы",
+      "path": "GameUI/SKILL.md"
+    },
+    {
+      "name": "SoundEngine",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Игровой звук",
+      "path": "SoundEngine/SKILL.md"
+    },
+    {
+      "name": "UnityMaster",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Unity",
+      "path": "UnityMaster/SKILL.md"
+    },
+    {
+      "name": "UnrealMaster",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Unreal",
+      "path": "UnrealMaster/SKILL.md"
+    },
+    {
+      "name": "GodotMaster",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Godot",
+      "path": "GodotMaster/SKILL.md"
+    },
+    {
+      "name": "GameEconomy",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Внутриигровая экономика без азартных механик",
+      "path": "GameEconomy/SKILL.md"
+    },
+    {
+      "name": "SaveSystem",
+      "category": "Игры и движки",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Сохранения",
+      "path": "SaveSystem/SKILL.md"
+    },
+    {
+      "name": "HostMaster",
+      "category": "Серверы и DevOps",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Хостинг",
+      "path": "HostMaster/SKILL.md"
+    },
+    {
+      "name": "ServerDoctor",
+      "category": "Серверы и DevOps",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Диагностика",
+      "path": "ServerDoctor/SKILL.md"
+    },
+    {
+      "name": "DeployMaster",
+      "category": "Серверы и DevOps",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Развёртывание",
+      "path": "DeployMaster/SKILL.md"
+    },
+    {
+      "name": "LogAnalyzer",
+      "category": "Серверы и DevOps",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Логи",
+      "path": "LogAnalyzer/SKILL.md"
+    },
+    {
+      "name": "AutoBackup",
+      "category": "Серверы и DevOps",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Резервные копии",
+      "path": "AutoBackup/SKILL.md"
+    },
+    {
+      "name": "DockerMaster",
+      "category": "Серверы и DevOps",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Контейнеры",
+      "path": "DockerMaster/SKILL.md"
+    },
+    {
+      "name": "LinuxMaster",
+      "category": "Серверы и DevOps",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Linux",
+      "path": "LinuxMaster/SKILL.md"
+    },
+    {
+      "name": "NetworkDoctor",
+      "category": "Серверы и DevOps",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Сеть",
+      "path": "NetworkDoctor/SKILL.md"
+    },
+    {
+      "name": "UltraOptimize",
+      "category": "Серверы и DevOps",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Ресурсы",
+      "path": "UltraOptimize/SKILL.md"
+    },
+    {
+      "name": "ReleaseMaster",
+      "category": "Серверы и DevOps",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Релизы",
+      "path": "ReleaseMaster/SKILL.md"
+    },
+    {
+      "name": "HostTips",
+      "category": "Серверы и DevOps",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "Оптимизация хостинга",
+      "path": "HostTips/SKILL.md"
+    },
+    {
+      "name": "cloudflare-deploy",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/cloudflare-deploy/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/cloudflare-deploy/SKILL.md"
+      }
+    },
+    {
+      "name": "netlify-deploy",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/netlify-deploy/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/netlify-deploy/SKILL.md"
+      }
+    },
+    {
+      "name": "render-deploy",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/render-deploy/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/render-deploy/SKILL.md"
+      }
+    },
+    {
+      "name": "vercel-deploy",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/vercel-deploy/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/vercel-deploy/SKILL.md"
+      }
+    },
+    {
+      "name": "vercel-optimize",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "VercelSkills",
+        "source": "vercel-labs/agent-skills",
+        "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+        "path": "skills/vercel-optimize/SKILL.md",
+        "url": "https://github.com/vercel-labs/agent-skills/blob/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/vercel-optimize/SKILL.md"
+      }
+    },
+    {
+      "name": "gh-fix-ci",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/gh-fix-ci/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/gh-fix-ci/SKILL.md"
+      }
+    },
+    {
+      "name": "gh-address-comments",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/gh-address-comments/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/gh-address-comments/SKILL.md"
+      }
+    },
+    {
+      "name": "git-workflow-and-versioning",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AddyOsmaniSkills",
+        "source": "addyosmani/agent-skills",
+        "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "path": "skills/git-workflow-and-versioning/SKILL.md",
+        "url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/git-workflow-and-versioning/SKILL.md"
+      }
+    },
+    {
+      "name": "ci-cd-and-automation",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AddyOsmaniSkills",
+        "source": "addyosmani/agent-skills",
+        "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "path": "skills/ci-cd-and-automation/SKILL.md",
+        "url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/ci-cd-and-automation/SKILL.md"
+      }
+    },
+    {
+      "name": "shipping-and-launch",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AddyOsmaniSkills",
+        "source": "addyosmani/agent-skills",
+        "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "path": "skills/shipping-and-launch/SKILL.md",
+        "url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/shipping-and-launch/SKILL.md"
+      }
+    },
+    {
+      "name": "observability-and-instrumentation",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AddyOsmaniSkills",
+        "source": "addyosmani/agent-skills",
+        "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "path": "skills/observability-and-instrumentation/SKILL.md",
+        "url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/observability-and-instrumentation/SKILL.md"
+      }
+    },
+    {
+      "name": "terraform-style-guide",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "terraform-test",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "terraform-stacks",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "firebase-hosting-basics",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "sentry",
+      "category": "Серверы и DevOps",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/sentry/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/sentry/SKILL.md"
+      }
+    },
+    {
+      "name": "SecurityGuard",
+      "category": "Безопасность",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Защитный аудит разрешённых проектов",
+      "path": "SecurityGuard/SKILL.md"
+    },
+    {
+      "name": "Obfuscator",
+      "category": "Безопасность",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Минификация собственного кода",
+      "path": "Obfuscator/SKILL.md"
+    },
+    {
+      "name": "DependencyGuard",
+      "category": "Безопасность",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Зависимости",
+      "path": "DependencyGuard/SKILL.md"
+    },
+    {
+      "name": "PrivacyChecker",
+      "category": "Безопасность",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Конфиденциальность",
+      "path": "PrivacyChecker/SKILL.md"
+    },
+    {
+      "name": "CodeAudit",
+      "category": "Безопасность",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Аудит кода",
+      "path": "CodeAudit/SKILL.md"
+    },
+    {
+      "name": "SecretGuard",
+      "category": "Безопасность",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Поиск случайно раскрытых ключей",
+      "path": "SecretGuard/SKILL.md"
+    },
+    {
+      "name": "PermissionGuard",
+      "category": "Безопасность",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Разрешения",
+      "path": "PermissionGuard/SKILL.md"
+    },
+    {
+      "name": "SkillSafety",
+      "category": "Безопасность",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Проверка инструкций сторонних скиллов",
+      "path": "SkillSafety/SKILL.md"
+    },
+    {
+      "name": "security-best-practices",
+      "category": "Безопасность",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Addy Osmani, Trail of Bits, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/security-best-practices/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-best-practices/SKILL.md"
+      }
+    },
+    {
+      "name": "security-ownership-map",
+      "category": "Безопасность",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Addy Osmani, Trail of Bits, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/security-ownership-map/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-ownership-map/SKILL.md"
+      }
+    },
+    {
+      "name": "security-threat-model",
+      "category": "Безопасность",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Addy Osmani, Trail of Bits, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/security-threat-model/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/security-threat-model/SKILL.md"
+      }
+    },
+    {
+      "name": "security-and-hardening",
+      "category": "Безопасность",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Addy Osmani, Trail of Bits, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AddyOsmaniSkills",
+        "source": "addyosmani/agent-skills",
+        "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "path": "skills/security-and-hardening/SKILL.md",
+        "url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/security-and-hardening/SKILL.md"
+      }
+    },
+    {
+      "name": "insecure-defaults",
+      "category": "Безопасность",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Addy Osmani, Trail of Bits, Awesome Agent Skills"
+    },
+    {
+      "name": "static-analysis",
+      "category": "Безопасность",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Addy Osmani, Trail of Bits, Awesome Agent Skills"
+    },
+    {
+      "name": "differential-review",
+      "category": "Безопасность",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Addy Osmani, Trail of Bits, Awesome Agent Skills",
+      "upstream": {
+        "folder": "TrailOfBitsSkills",
+        "source": "trailofbits/skills",
+        "sha": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "path": "plugins/differential-review/skills/differential-review/SKILL.md",
+        "related": false,
+        "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/differential-review/skills/differential-review/SKILL.md"
+      }
+    },
+    {
+      "name": "property-based-testing",
+      "category": "Безопасность",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Addy Osmani, Trail of Bits, Awesome Agent Skills",
+      "upstream": {
+        "folder": "TrailOfBitsSkills",
+        "source": "trailofbits/skills",
+        "sha": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "path": "plugins/property-based-testing/skills/property-based-testing/SKILL.md",
+        "related": false,
+        "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/property-based-testing/skills/property-based-testing/SKILL.md"
+      }
+    },
+    {
+      "name": "firebase-security-rules-auditor",
+      "category": "Безопасность",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Addy Osmani, Trail of Bits, Awesome Agent Skills"
+    },
+    {
+      "name": "PromptMaster",
+      "category": "ИИ и агенты",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "Промпты",
+      "path": "PromptMaster/SKILL.md"
+    },
+    {
+      "name": "SkillForge",
+      "category": "ИИ и агенты",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Создание скиллов",
+      "path": "SkillForge/SKILL.md"
+    },
+    {
+      "name": "SkillOrchestrator",
+      "category": "ИИ и агенты",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Маршрутизация задач",
+      "path": "SkillOrchestrator/SKILL.md"
+    },
+    {
+      "name": "ContextMaster",
+      "category": "ИИ и агенты",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Контекст",
+      "path": "ContextMaster/SKILL.md"
+    },
+    {
+      "name": "ResearchPRO",
+      "category": "ИИ и агенты",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Исследования",
+      "path": "ResearchPRO/SKILL.md"
+    },
+    {
+      "name": "ModelConnector",
+      "category": "ИИ и агенты",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Подключение моделей",
+      "path": "ModelConnector/SKILL.md"
+    },
+    {
+      "name": "AgentFactory",
+      "category": "ИИ и агенты",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Агенты",
+      "path": "AgentFactory/SKILL.md"
+    },
+    {
+      "name": "MemoryMaster",
+      "category": "ИИ и агенты",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Управление памятью с согласия пользователя",
+      "path": "MemoryMaster/SKILL.md"
+    },
+    {
+      "name": "AIOptimizer",
+      "category": "ИИ и агенты",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Эффективность запросов",
+      "path": "AIOptimizer/SKILL.md"
+    },
+    {
+      "name": "PromptTester",
+      "category": "ИИ и агенты",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Оценка промптов",
+      "path": "PromptTester/SKILL.md"
+    },
+    {
+      "name": "AgentStudio",
+      "category": "ИИ и агенты",
+      "type": "AiSkills",
+      "status": "existing",
+      "description": "Координация ролей",
+      "path": "AgentStudio/SKILL.md"
+    },
+    {
+      "name": "skill-creator",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/skill-creator/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator/SKILL.md"
+      }
+    },
+    {
+      "name": "skill-installer",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.system/skill-installer/SKILL.md",
+        "related": false,
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/skill-installer/SKILL.md"
+      }
+    },
+    {
+      "name": "writing-skills",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills",
+      "upstream": {
+        "folder": "Superpowers",
+        "source": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/writing-skills/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/SKILL.md"
+      }
+    },
+    {
+      "name": "using-superpowers",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills",
+      "upstream": {
+        "folder": "Superpowers",
+        "source": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "path": "skills/using-superpowers/SKILL.md",
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-superpowers/SKILL.md"
+      }
+    },
+    {
+      "name": "context-engineering",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AddyOsmaniSkills",
+        "source": "addyosmani/agent-skills",
+        "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "path": "skills/context-engineering/SKILL.md",
+        "url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/context-engineering/SKILL.md"
+      }
+    },
+    {
+      "name": "openai-docs",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/openai-docs/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/openai-docs/SKILL.md"
+      }
+    },
+    {
+      "name": "chatgpt-apps",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/chatgpt-apps/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/chatgpt-apps/SKILL.md"
+      }
+    },
+    {
+      "name": "gemini-api-dev",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills",
+      "upstream": {
+        "folder": "GeminiSkills",
+        "source": "google-gemini/gemini-skills",
+        "sha": "74ef0a6020769b4ed583c8093179850a16ab9f2a",
+        "path": "skills/gemini-api-dev/SKILL.md",
+        "url": "https://github.com/google-gemini/gemini-skills/blob/74ef0a6020769b4ed583c8093179850a16ab9f2a/skills/gemini-api-dev/SKILL.md"
+      }
+    },
+    {
+      "name": "gemini-live-api-dev",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills",
+      "upstream": {
+        "folder": "GeminiSkills",
+        "source": "google-gemini/gemini-skills",
+        "sha": "74ef0a6020769b4ed583c8093179850a16ab9f2a",
+        "path": "skills/gemini-live-api-dev/SKILL.md",
+        "url": "https://github.com/google-gemini/gemini-skills/blob/74ef0a6020769b4ed583c8093179850a16ab9f2a/skills/gemini-live-api-dev/SKILL.md"
+      }
+    },
+    {
+      "name": "gemini-interactions-api",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills"
+    },
+    {
+      "name": "agents-sdk",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills"
+    },
+    {
+      "name": "hugging-face-model-trainer",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills"
+    },
+    {
+      "name": "hugging-face-evaluation",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills"
+    },
+    {
+      "name": "hugging-face-datasets",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "related-upstream",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills",
+      "upstream": {
+        "folder": "HuggingFaceSkills",
+        "source": "huggingface/skills",
+        "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+        "path": "skills/huggingface-datasets/SKILL.md",
+        "related": true,
+        "url": "https://github.com/huggingface/skills/blob/b76dfd959d2b2efdd4ccd385df702a962b659cf2/skills/huggingface-datasets/SKILL.md"
+      }
+    },
+    {
+      "name": "huggingface-gradio",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills",
+      "upstream": {
+        "folder": "HuggingFaceSkills",
+        "source": "huggingface/skills",
+        "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+        "path": "skills/huggingface-gradio/SKILL.md",
+        "url": "https://github.com/huggingface/skills/blob/b76dfd959d2b2efdd4ccd385df702a962b659cf2/skills/huggingface-gradio/SKILL.md"
+      }
+    },
+    {
+      "name": "transformers.js",
+      "category": "ИИ и агенты",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills",
+      "upstream": {
+        "folder": "HuggingFaceSkills",
+        "source": "huggingface/skills",
+        "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+        "path": "skills/transformers.js/SKILL.md",
+        "url": "https://github.com/huggingface/skills/blob/b76dfd959d2b2efdd4ccd385df702a962b659cf2/skills/transformers.js/SKILL.md"
+      }
+    },
+    {
+      "name": "VideoMaster",
+      "category": "Изображения, видео и аудио",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Видео",
+      "path": "VideoMaster/SKILL.md"
+    },
+    {
+      "name": "SoundStudio",
+      "category": "Изображения, видео и аудио",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Звук",
+      "path": "SoundStudio/SKILL.md"
+    },
+    {
+      "name": "AssetCreator",
+      "category": "Изображения, видео и аудио",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Ассеты",
+      "path": "AssetCreator/SKILL.md"
+    },
+    {
+      "name": "LogoMaster",
+      "category": "Изображения, видео и аудио",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Логотипы",
+      "path": "LogoMaster/SKILL.md"
+    },
+    {
+      "name": "IconMaster",
+      "category": "Изображения, видео и аудио",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Иконки",
+      "path": "IconMaster/SKILL.md"
+    },
+    {
+      "name": "VectorPRO",
+      "category": "Изображения, видео и аудио",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "SVG",
+      "path": "VectorPRO/SKILL.md"
+    },
+    {
+      "name": "PhotoMaster",
+      "category": "Изображения, видео и аудио",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Фото",
+      "path": "PhotoMaster/SKILL.md"
+    },
+    {
+      "name": "ThumbnailMaster",
+      "category": "Изображения, видео и аудио",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Превью",
+      "path": "ThumbnailMaster/SKILL.md"
+    },
+    {
+      "name": "SpriteMaster",
+      "category": "Изображения, видео и аудио",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Спрайты",
+      "path": "SpriteMaster/SKILL.md"
+    },
+    {
+      "name": "RenderPRO",
+      "category": "Изображения, видео и аудио",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Визуализация",
+      "path": "RenderPRO/SKILL.md"
+    },
+    {
+      "name": "imagegen",
+      "category": "Изображения, видео и аудио",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.system/imagegen/SKILL.md",
+        "related": false,
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.system/imagegen/SKILL.md"
+      }
+    },
+    {
+      "name": "sora",
+      "category": "Изображения, видео и аудио",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Anthropic, Awesome Agent Skills"
+    },
+    {
+      "name": "speech",
+      "category": "Изображения, видео и аудио",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/speech/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/speech/SKILL.md"
+      }
+    },
+    {
+      "name": "transcribe",
+      "category": "Изображения, видео и аудио",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/transcribe/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/transcribe/SKILL.md"
+      }
+    },
+    {
+      "name": "screenshot",
+      "category": "Изображения, видео и аудио",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/screenshot/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/screenshot/SKILL.md"
+      }
+    },
+    {
+      "name": "slack-gif-creator",
+      "category": "Изображения, видео и аудио",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/slack-gif-creator/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/slack-gif-creator/SKILL.md"
+      }
+    },
+    {
+      "name": "remotion",
+      "category": "Изображения, видео и аудио",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Anthropic, Awesome Agent Skills"
+    },
+    {
+      "name": "AutoDocumentation",
+      "category": "Документы и офис",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Документация",
+      "path": "AutoDocumentation/SKILL.md"
+    },
+    {
+      "name": "READMEPro",
+      "category": "Документы и офис",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "README",
+      "path": "READMEPro/SKILL.md"
+    },
+    {
+      "name": "TranslateMaster",
+      "category": "Документы и офис",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Локализация",
+      "path": "TranslateMaster/SKILL.md"
+    },
+    {
+      "name": "ReportMaster",
+      "category": "Документы и офис",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Отчёты",
+      "path": "ReportMaster/SKILL.md"
+    },
+    {
+      "name": "docx",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/docx/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx/SKILL.md"
+      }
+    },
+    {
+      "name": "pdf",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/pdf/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pdf/SKILL.md"
+      }
+    },
+    {
+      "name": "pptx",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/pptx/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx/SKILL.md"
+      }
+    },
+    {
+      "name": "xlsx",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/xlsx/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/xlsx/SKILL.md"
+      }
+    },
+    {
+      "name": "doc",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "slides",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "UIUXProMaxSkills",
+        "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "sha": "d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f",
+        "path": ".claude/skills/slides/SKILL.md",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f/.claude/skills/slides/SKILL.md"
+      }
+    },
+    {
+      "name": "spreadsheet",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "unresolved",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills"
+    },
+    {
+      "name": "doc-coauthoring",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/doc-coauthoring/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/doc-coauthoring/SKILL.md"
+      }
+    },
+    {
+      "name": "internal-comms",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/internal-comms/SKILL.md",
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/internal-comms/SKILL.md"
+      }
+    },
+    {
+      "name": "jupyter-notebook",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "OpenAISkills",
+        "source": "openai/skills",
+        "sha": "49f948faa9258a0c61caceaf225e179651397431",
+        "path": "skills/.curated/jupyter-notebook/SKILL.md",
+        "url": "https://github.com/openai/skills/blob/49f948faa9258a0c61caceaf225e179651397431/skills/.curated/jupyter-notebook/SKILL.md"
+      }
+    },
+    {
+      "name": "documentation-and-adrs",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AddyOsmaniSkills",
+        "source": "addyosmani/agent-skills",
+        "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+        "path": "skills/documentation-and-adrs/SKILL.md",
+        "url": "https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/documentation-and-adrs/SKILL.md"
+      }
+    },
+    {
+      "name": "gws-drive",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "GoogleWorkspaceSkills",
+        "source": "googleworkspace/cli",
+        "sha": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+        "path": "skills/gws-drive/SKILL.md",
+        "url": "https://github.com/googleworkspace/cli/blob/8e945eed02a8230af122ec6247cc218d28c1f1ce/skills/gws-drive/SKILL.md"
+      }
+    },
+    {
+      "name": "gws-docs",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "GoogleWorkspaceSkills",
+        "source": "googleworkspace/cli",
+        "sha": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+        "path": "skills/gws-docs/SKILL.md",
+        "url": "https://github.com/googleworkspace/cli/blob/8e945eed02a8230af122ec6247cc218d28c1f1ce/skills/gws-docs/SKILL.md"
+      }
+    },
+    {
+      "name": "gws-sheets",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "GoogleWorkspaceSkills",
+        "source": "googleworkspace/cli",
+        "sha": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+        "path": "skills/gws-sheets/SKILL.md",
+        "url": "https://github.com/googleworkspace/cli/blob/8e945eed02a8230af122ec6247cc218d28c1f1ce/skills/gws-sheets/SKILL.md"
+      }
+    },
+    {
+      "name": "gws-slides",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "GoogleWorkspaceSkills",
+        "source": "googleworkspace/cli",
+        "sha": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+        "path": "skills/gws-slides/SKILL.md",
+        "url": "https://github.com/googleworkspace/cli/blob/8e945eed02a8230af122ec6247cc218d28c1f1ce/skills/gws-slides/SKILL.md"
+      }
+    },
+    {
+      "name": "gws-gmail",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "GoogleWorkspaceSkills",
+        "source": "googleworkspace/cli",
+        "sha": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+        "path": "skills/gws-gmail/SKILL.md",
+        "url": "https://github.com/googleworkspace/cli/blob/8e945eed02a8230af122ec6247cc218d28c1f1ce/skills/gws-gmail/SKILL.md"
+      }
+    },
+    {
+      "name": "gws-calendar",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "GoogleWorkspaceSkills",
+        "source": "googleworkspace/cli",
+        "sha": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+        "path": "skills/gws-calendar/SKILL.md",
+        "url": "https://github.com/googleworkspace/cli/blob/8e945eed02a8230af122ec6247cc218d28c1f1ce/skills/gws-calendar/SKILL.md"
+      }
+    },
+    {
+      "name": "gws-forms",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "GoogleWorkspaceSkills",
+        "source": "googleworkspace/cli",
+        "sha": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+        "path": "skills/gws-forms/SKILL.md",
+        "url": "https://github.com/googleworkspace/cli/blob/8e945eed02a8230af122ec6247cc218d28c1f1ce/skills/gws-forms/SKILL.md"
+      }
+    },
+    {
+      "name": "gws-tasks",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "GoogleWorkspaceSkills",
+        "source": "googleworkspace/cli",
+        "sha": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+        "path": "skills/gws-tasks/SKILL.md",
+        "url": "https://github.com/googleworkspace/cli/blob/8e945eed02a8230af122ec6247cc218d28c1f1ce/skills/gws-tasks/SKILL.md"
+      }
+    },
+    {
+      "name": "gws-keep",
+      "category": "Документы и офис",
+      "type": "community",
+      "status": "verified-path",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "GoogleWorkspaceSkills",
+        "source": "googleworkspace/cli",
+        "sha": "8e945eed02a8230af122ec6247cc218d28c1f1ce",
+        "path": "skills/gws-keep/SKILL.md",
+        "url": "https://github.com/googleworkspace/cli/blob/8e945eed02a8230af122ec6247cc218d28c1f1ce/skills/gws-keep/SKILL.md"
+      }
+    },
+    {
+      "name": "Studio100",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Виртуальные роли студии",
+      "path": "Studio100/SKILL.md"
+    },
+    {
+      "name": "FullStackFactory",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Полный стек",
+      "path": "FullStackFactory/SKILL.md"
+    },
+    {
+      "name": "OnePrompt",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Запрос в техническое задание",
+      "path": "OnePrompt/SKILL.md"
+    },
+    {
+      "name": "ProjectDNA",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Анализ архитектуры",
+      "path": "ProjectDNA/SKILL.md"
+    },
+    {
+      "name": "SelfReview",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Повторная проверка",
+      "path": "SelfReview/SKILL.md"
+    },
+    {
+      "name": "MultiModel",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Координация моделей",
+      "path": "MultiModel/SKILL.md"
+    },
+    {
+      "name": "AutoResearch",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Исследование технологий",
+      "path": "AutoResearch/SKILL.md"
+    },
+    {
+      "name": "DesignReplica",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Интерфейсы по разрешённым референсам",
+      "path": "DesignReplica/SKILL.md"
+    },
+    {
+      "name": "ErrorMemory",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "История исправлений",
+      "path": "ErrorMemory/SKILL.md"
+    },
+    {
+      "name": "AutoRepair",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Восстановление",
+      "path": "AutoRepair/SKILL.md"
+    },
+    {
+      "name": "FeatureFactory",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Новые функции",
+      "path": "FeatureFactory/SKILL.md"
+    },
+    {
+      "name": "SmartRefactor",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Безопасный рефакторинг",
+      "path": "SmartRefactor/SKILL.md"
+    },
+    {
+      "name": "FileMaster",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Форматы файлов",
+      "path": "FileMaster/SKILL.md"
+    },
+    {
+      "name": "PackageMaster",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Установщики",
+      "path": "PackageMaster/SKILL.md"
+    },
+    {
+      "name": "BenchmarkPRO",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Измерения",
+      "path": "BenchmarkPRO/SKILL.md"
+    },
+    {
+      "name": "SkillUpdater",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Обновление скиллов",
+      "path": "SkillUpdater/SKILL.md"
+    },
+    {
+      "name": "SkillValidator",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Валидация",
+      "path": "SkillValidator/SKILL.md"
+    },
+    {
+      "name": "SkillAdapter",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Адаптация к агентам",
+      "path": "SkillAdapter/SKILL.md"
+    },
+    {
+      "name": "SkillMarketplace",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Каталог",
+      "path": "SkillMarketplace/SKILL.md"
+    },
+    {
+      "name": "AiSkills Ultimate",
+      "category": "Суперскиллы",
+      "type": "AiSkills",
+      "status": "initial-draft",
+      "description": "Оркестрация",
+      "path": "AiSkills Ultimate/SKILL.md"
+    }
+  ],
+  "collections": [
+    {
+      "folder": "Superpowers",
+      "source": "obra/superpowers",
+      "sha": "22f0b463e7a5e579904dd6211a520321035526f7"
+    },
+    {
+      "folder": "AnthropicSkills",
+      "source": "anthropics/skills",
+      "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
+    },
+    {
+      "folder": "OpenAISkills",
+      "source": "openai/skills",
+      "sha": "49f948faa9258a0c61caceaf225e179651397431"
+    },
+    {
+      "folder": "VercelSkills",
+      "source": "vercel-labs/agent-skills",
+      "sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+    },
+    {
+      "folder": "AddyOsmaniSkills",
+      "source": "addyosmani/agent-skills",
+      "sha": "57d90c8b288b6d87787e6451f24af6e095ef4488"
+    },
+    {
+      "folder": "UIUXProMaxSkills",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "sha": "d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f"
+    },
+    {
+      "folder": "TrailOfBitsSkills",
+      "source": "trailofbits/skills",
+      "sha": "149d7b21f4067765b82e67029730b42d228ef4b4"
+    },
+    {
+      "folder": "AwesomeAgentSkills",
+      "source": "VoltAgent/awesome-agent-skills",
+      "sha": "e299ea59dfc94372b4d779c1de4fe98424a27782"
+    },
+    {
+      "folder": "ExpoSkills",
+      "source": "expo/skills",
+      "sha": "1223b9b2e3e2081f6728369472601990515d9c58"
+    },
+    {
+      "folder": "GoogleWorkspaceSkills",
+      "source": "googleworkspace/cli",
+      "sha": "8e945eed02a8230af122ec6247cc218d28c1f1ce"
+    },
+    {
+      "folder": "GeminiSkills",
+      "source": "google-gemini/gemini-skills",
+      "sha": "74ef0a6020769b4ed583c8093179850a16ab9f2a"
+    },
+    {
+      "folder": "HuggingFaceSkills",
+      "source": "huggingface/skills",
+      "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2"
+    }
+  ]
+}

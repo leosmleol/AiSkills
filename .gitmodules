@@ -1,0 +1,36 @@
+[submodule "Superpowers"]
+	path = Superpowers
+	url = https://github.com/obra/superpowers.git
+[submodule "AnthropicSkills"]
+	path = AnthropicSkills
+	url = https://github.com/anthropics/skills.git
+[submodule "OpenAISkills"]
+	path = OpenAISkills
+	url = https://github.com/openai/skills.git
+[submodule "VercelSkills"]
+	path = VercelSkills
+	url = https://github.com/vercel-labs/agent-skills.git
+[submodule "AddyOsmaniSkills"]
+	path = AddyOsmaniSkills
+	url = https://github.com/addyosmani/agent-skills.git
+[submodule "UIUXProMaxSkills"]
+	path = UIUXProMaxSkills
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+[submodule "TrailOfBitsSkills"]
+	path = TrailOfBitsSkills
+	url = https://github.com/trailofbits/skills.git
+[submodule "AwesomeAgentSkills"]
+	path = AwesomeAgentSkills
+	url = https://github.com/VoltAgent/awesome-agent-skills.git
+[submodule "ExpoSkills"]
+	path = ExpoSkills
+	url = https://github.com/expo/skills.git
+[submodule "GoogleWorkspaceSkills"]
+	path = GoogleWorkspaceSkills
+	url = https://github.com/googleworkspace/cli.git
+[submodule "GeminiSkills"]
+	path = GeminiSkills
+	url = https://github.com/google-gemini/gemini-skills.git
+[submodule "HuggingFaceSkills"]
+	path = HuggingFaceSkills
+	url = https://github.com/huggingface/skills.git
