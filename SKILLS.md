@@ -1,0 +1,121 @@
+# AiSkills — новые корневые скиллы
+
+117 новых инструкций (начальная версия), дополнительно к 16 ранее существующим. Не прошли проверку на всех агентах.
+
+- [DevFactory](DevFactory/SKILL.md) — Координация ролей разработчиков
+- [CodeDoctor](CodeDoctor/SKILL.md) — Восстановление кода
+- [CodeEvolution](CodeEvolution/SKILL.md) — Пошаговое улучшение
+- [ArchitecturePRO](ArchitecturePRO/SKILL.md) — Архитектура
+- [ProjectRescue](ProjectRescue/SKILL.md) — Восстановление проектов
+- [SmartMerge](SmartMerge/SKILL.md) — Объединение проектов
+- [VersionMaster](VersionMaster/SKILL.md) — Миграции
+- [CrossPlatform](CrossPlatform/SKILL.md) — Кроссплатформенность
+- [BugHunter](BugHunter/SKILL.md) — Поиск и исправление ошибок
+- [InfinitePolish](InfinitePolish/SKILL.md) — Ограниченные циклы улучшений
+- [QualityGate](QualityGate/SKILL.md) — Критерии готовности
+- [AntiBreak](AntiBreak/SKILL.md) — Сохранение функционала
+- [ZeroPlaceholder](ZeroPlaceholder/SKILL.md) — Поиск заглушек
+- [AutoTester](AutoTester/SKILL.md) — Автотесты
+- [RegressionGuard](RegressionGuard/SKILL.md) — Проверка регрессий
+- [CompatibilityGuard](CompatibilityGuard/SKILL.md) — Совместимость
+- [DeepInspector](DeepInspector/SKILL.md) — Анализ проекта
+- [RealityCheck](RealityCheck/SKILL.md) — Проверка заявлений о работе
+- [PixelMaster](PixelMaster/SKILL.md) — Пиксель-арт
+- [BrandStudio](BrandStudio/SKILL.md) — Брендинг
+- [MotionPRO](MotionPRO/SKILL.md) — Анимации
+- [InterfaceDoctor](InterfaceDoctor/SKILL.md) — Исправление UI
+- [HumanTouch](HumanTouch/SKILL.md) — Индивидуальный стиль
+- [AppDesigner](AppDesigner/SKILL.md) — Дизайн приложений
+- [WebDesigner](WebDesigner/SKILL.md) — Дизайн сайтов
+- [WebStudioPRO](WebStudioPRO/SKILL.md) — Full-stack
+- [DatabaseMaster](DatabaseMaster/SKILL.md) — Базы данных
+- [BotMaster](BotMaster/SKILL.md) — Боты
+- [MCPMaster](MCPMaster/SKILL.md) — MCP-интеграции
+- [EXEMaster](EXEMaster/SKILL.md) — Windows
+- [MobileOptimize](MobileOptimize/SKILL.md) — Оптимизация мобильных приложений
+- [AppTester](AppTester/SKILL.md) — Тестирование приложений
+- [BuildMaster](BuildMaster/SKILL.md) — Сборка
+- [AutoUpdate](AutoUpdate/SKILL.md) — Обновления
+- [ResourceSaver](ResourceSaver/SKILL.md) — Экономия ресурсов
+- [GameMaster](GameMaster/SKILL.md) — Игры
+- [PhysicsPRO](PhysicsPRO/SKILL.md) — Игровая физика
+- [WorldForge](WorldForge/SKILL.md) — Миры
+- [RobloxStudioPRO](RobloxStudioPRO/SKILL.md) — Roblox Studio
+- [GameBalance](GameBalance/SKILL.md) — Баланс
+- [NPCIntelligence](NPCIntelligence/SKILL.md) — Поведение NPC
+- [PluginMaster](PluginMaster/SKILL.md) — Плагины Minecraft
+- [MinecraftModMaster](MinecraftModMaster/SKILL.md) — Моды
+- [TextureForge](TextureForge/SKILL.md) — Текстуры
+- [ShaderMaster](ShaderMaster/SKILL.md) — Шейдеры
+- [AnimationPRO](AnimationPRO/SKILL.md) — Анимации
+- [GameOptimize](GameOptimize/SKILL.md) — Оптимизация FPS
+- [MultiplayerMaster](MultiplayerMaster/SKILL.md) — Мультиплеер
+- [TerrainMaster](TerrainMaster/SKILL.md) — Ландшафт
+- [GameUI](GameUI/SKILL.md) — Игровые интерфейсы
+- [SoundEngine](SoundEngine/SKILL.md) — Игровой звук
+- [UnityMaster](UnityMaster/SKILL.md) — Unity
+- [UnrealMaster](UnrealMaster/SKILL.md) — Unreal
+- [GodotMaster](GodotMaster/SKILL.md) — Godot
+- [GameEconomy](GameEconomy/SKILL.md) — Внутриигровая экономика без азартных механик
+- [SaveSystem](SaveSystem/SKILL.md) — Сохранения
+- [HostMaster](HostMaster/SKILL.md) — Хостинг
+- [ServerDoctor](ServerDoctor/SKILL.md) — Диагностика
+- [DeployMaster](DeployMaster/SKILL.md) — Развёртывание
+- [LogAnalyzer](LogAnalyzer/SKILL.md) — Логи
+- [AutoBackup](AutoBackup/SKILL.md) — Резервные копии
+- [DockerMaster](DockerMaster/SKILL.md) — Контейнеры
+- [LinuxMaster](LinuxMaster/SKILL.md) — Linux
+- [NetworkDoctor](NetworkDoctor/SKILL.md) — Сеть
+- [UltraOptimize](UltraOptimize/SKILL.md) — Ресурсы
+- [ReleaseMaster](ReleaseMaster/SKILL.md) — Релизы
+- [SecurityGuard](SecurityGuard/SKILL.md) — Защитный аудит разрешённых проектов
+- [Obfuscator](Obfuscator/SKILL.md) — Минификация собственного кода
+- [DependencyGuard](DependencyGuard/SKILL.md) — Зависимости
+- [PrivacyChecker](PrivacyChecker/SKILL.md) — Конфиденциальность
+- [CodeAudit](CodeAudit/SKILL.md) — Аудит кода
+- [SecretGuard](SecretGuard/SKILL.md) — Поиск случайно раскрытых ключей
+- [PermissionGuard](PermissionGuard/SKILL.md) — Разрешения
+- [SkillSafety](SkillSafety/SKILL.md) — Проверка инструкций сторонних скиллов
+- [SkillForge](SkillForge/SKILL.md) — Создание скиллов
+- [SkillOrchestrator](SkillOrchestrator/SKILL.md) — Маршрутизация задач
+- [ContextMaster](ContextMaster/SKILL.md) — Контекст
+- [ResearchPRO](ResearchPRO/SKILL.md) — Исследования
+- [ModelConnector](ModelConnector/SKILL.md) — Подключение моделей
+- [AgentFactory](AgentFactory/SKILL.md) — Агенты
+- [MemoryMaster](MemoryMaster/SKILL.md) — Управление памятью с согласия пользователя
+- [AIOptimizer](AIOptimizer/SKILL.md) — Эффективность запросов
+- [PromptTester](PromptTester/SKILL.md) — Оценка промптов
+- [VideoMaster](VideoMaster/SKILL.md) — Видео
+- [SoundStudio](SoundStudio/SKILL.md) — Звук
+- [AssetCreator](AssetCreator/SKILL.md) — Ассеты
+- [LogoMaster](LogoMaster/SKILL.md) — Логотипы
+- [IconMaster](IconMaster/SKILL.md) — Иконки
+- [VectorPRO](VectorPRO/SKILL.md) — SVG
+- [PhotoMaster](PhotoMaster/SKILL.md) — Фото
+- [ThumbnailMaster](ThumbnailMaster/SKILL.md) — Превью
+- [SpriteMaster](SpriteMaster/SKILL.md) — Спрайты
+- [RenderPRO](RenderPRO/SKILL.md) — Визуализация
+- [AutoDocumentation](AutoDocumentation/SKILL.md) — Документация
+- [READMEPro](READMEPro/SKILL.md) — README
+- [TranslateMaster](TranslateMaster/SKILL.md) — Локализация
+- [ReportMaster](ReportMaster/SKILL.md) — Отчёты
+- [Studio100](Studio100/SKILL.md) — Виртуальные роли студии
+- [FullStackFactory](FullStackFactory/SKILL.md) — Полный стек
+- [OnePrompt](OnePrompt/SKILL.md) — Запрос в техническое задание
+- [ProjectDNA](ProjectDNA/SKILL.md) — Анализ архитектуры
+- [SelfReview](SelfReview/SKILL.md) — Повторная проверка
+- [MultiModel](MultiModel/SKILL.md) — Координация моделей
+- [AutoResearch](AutoResearch/SKILL.md) — Исследование технологий
+- [DesignReplica](DesignReplica/SKILL.md) — Интерфейсы по разрешённым референсам
+- [ErrorMemory](ErrorMemory/SKILL.md) — История исправлений
+- [AutoRepair](AutoRepair/SKILL.md) — Восстановление
+- [FeatureFactory](FeatureFactory/SKILL.md) — Новые функции
+- [SmartRefactor](SmartRefactor/SKILL.md) — Безопасный рефакторинг
+- [FileMaster](FileMaster/SKILL.md) — Форматы файлов
+- [PackageMaster](PackageMaster/SKILL.md) — Установщики
+- [BenchmarkPRO](BenchmarkPRO/SKILL.md) — Измерения
+- [SkillUpdater](SkillUpdater/SKILL.md) — Обновление скиллов
+- [SkillValidator](SkillValidator/SKILL.md) — Валидация
+- [SkillAdapter](SkillAdapter/SKILL.md) — Адаптация к агентам
+- [SkillMarketplace](SkillMarketplace/SKILL.md) — Каталог
+- [AiSkills Ultimate](AiSkills Ultimate/SKILL.md) — Оркестрация
