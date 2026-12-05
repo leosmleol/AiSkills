@@ -1,3 +1,9 @@
 # firebase-security-rules-auditor
 
-Кандидат из первоначального каталога. Точный актуальный первоисточник не подтверждён. Не установлен. Для поиска используйте [список коллекций](../COMMUNITY.md) и [skills.sh](https://skills.sh). Проверьте происхождение, лицензию и содержимое перед установкой. Этот файл не является SKILL.md.
+Путь в дереве первоисточника подтверждён.
+
+- [Оригинальный SKILL.md](https://github.com/firebase/agent-skills/blob/2651897b88c2dd3313f4f1b348d46f42ec0b420f/skills/firebase-security-rules-auditor/SKILL.md)
+- [Коллекция в корне](../FirebaseSkills)
+- Локальный путь после инициализации submodules: `../FirebaseSkills/skills/firebase-security-rules-auditor/SKILL.md`
+
+Перед установкой изучите лицензию, SKILL.md и вспомогательные файлы. Содержимое не проверено на безопасность и совместимость. Этот README — указатель, не копия скилла.

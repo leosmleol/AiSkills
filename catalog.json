@@ -1,12 +1,12 @@
 {
   "name": "AiSkills MegaPack",
-  "version": "0.2.0-root",
+  "version": "0.3.0-root",
   "stats": {
     "existing": 16,
     "initialDraft": 117,
-    "verifiedUpstream": 89,
-    "relatedUpstream": 7,
-    "unresolved": 44,
+    "verifiedUpstream": 103,
+    "relatedUpstream": 18,
+    "unresolved": 19,
     "total": 273
   },
   "sources": {
@@ -792,15 +792,29 @@
       "name": "angular-developer",
       "category": "Сайты и API",
       "type": "community",
-      "status": "unresolved",
-      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+      "status": "verified-path",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AngularSkills",
+        "source": "angular/skills",
+        "sha": "328f35b2343f7f5fd1fc5a623c976de2a1ca4e79",
+        "path": "angular-developer/SKILL.md",
+        "url": "https://github.com/angular/skills/blob/328f35b2343f7f5fd1fc5a623c976de2a1ca4e79/angular-developer/SKILL.md"
+      }
     },
     {
       "name": "angular-new-app",
       "category": "Сайты и API",
       "type": "community",
-      "status": "unresolved",
-      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+      "status": "verified-path",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AngularSkills",
+        "source": "angular/skills",
+        "sha": "328f35b2343f7f5fd1fc5a623c976de2a1ca4e79",
+        "path": "angular-new-app/SKILL.md",
+        "url": "https://github.com/angular/skills/blob/328f35b2343f7f5fd1fc5a623c976de2a1ca4e79/angular-new-app/SKILL.md"
+      }
     },
     {
       "name": "aspnet-core",
@@ -834,36 +848,71 @@
       "name": "postgres-best-practices",
       "category": "Сайты и API",
       "type": "community",
-      "status": "unresolved",
-      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+      "status": "verified-path",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "PostgresSkills",
+        "source": "neondatabase/postgres-skills",
+        "sha": "02cbe6d880f35ad2fbbbff3cec42fa12057e011c",
+        "path": "skills/postgres-best-practices/SKILL.md",
+        "url": "https://github.com/neondatabase/postgres-skills/blob/02cbe6d880f35ad2fbbbff3cec42fa12057e011c/skills/postgres-best-practices/SKILL.md"
+      }
     },
     {
       "name": "mongodb-schema-design",
       "category": "Сайты и API",
       "type": "community",
-      "status": "unresolved",
-      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+      "status": "verified-path",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "MongoDBSkills",
+        "source": "mongodb/agent-skills",
+        "sha": "967cbea1a51e6b9387304e1e88ebf57151207c70",
+        "path": "skills/mongodb-schema-design/SKILL.md",
+        "url": "https://github.com/mongodb/agent-skills/blob/967cbea1a51e6b9387304e1e88ebf57151207c70/skills/mongodb-schema-design/SKILL.md"
+      }
     },
     {
       "name": "mongodb-query-optimizer",
       "category": "Сайты и API",
       "type": "community",
-      "status": "unresolved",
-      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+      "status": "verified-path",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "MongoDBSkills",
+        "source": "mongodb/agent-skills",
+        "sha": "967cbea1a51e6b9387304e1e88ebf57151207c70",
+        "path": "skills/mongodb-query-optimizer/SKILL.md",
+        "url": "https://github.com/mongodb/agent-skills/blob/967cbea1a51e6b9387304e1e88ebf57151207c70/skills/mongodb-query-optimizer/SKILL.md"
+      }
     },
     {
       "name": "redis-core",
       "category": "Сайты и API",
       "type": "community",
-      "status": "unresolved",
-      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+      "status": "verified-path",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "RedisSkills",
+        "source": "redis/agent-skills",
+        "sha": "74708dab4b3f81a9845803c3f642a4f7d443af69",
+        "path": "skills/redis-core/SKILL.md",
+        "url": "https://github.com/redis/agent-skills/blob/74708dab4b3f81a9845803c3f642a4f7d443af69/skills/redis-core/SKILL.md"
+      }
     },
     {
       "name": "neon-postgres",
       "category": "Сайты и API",
       "type": "community",
-      "status": "unresolved",
-      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills"
+      "status": "verified-path",
+      "sources": "Vercel, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "NeonSkills",
+        "source": "neondatabase/agent-skills",
+        "sha": "c8a07aa24151d9bfec2013702360e84607be50e0",
+        "path": "skills/neon-postgres/SKILL.md",
+        "url": "https://github.com/neondatabase/agent-skills/blob/c8a07aa24151d9bfec2013702360e84607be50e0/skills/neon-postgres/SKILL.md"
+      }
     },
     {
       "name": "modern-python",
@@ -991,8 +1040,16 @@
       "name": "expo-api-routes",
       "category": "Мобильные и компьютерные приложения",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Awesome Agent Skills"
+      "status": "related-upstream",
+      "sources": "OpenAI, Awesome Agent Skills",
+      "upstream": {
+        "folder": "ExpoSkills",
+        "source": "expo/skills",
+        "sha": "1223b9b2e3e2081f6728369472601990515d9c58",
+        "path": "plugins/expo/skills/expo-router/SKILL.md",
+        "related": true,
+        "url": "https://github.com/expo/skills/blob/1223b9b2e3e2081f6728369472601990515d9c58/plugins/expo/skills/expo-router/SKILL.md"
+      }
     },
     {
       "name": "expo-cicd-workflows",
@@ -1013,8 +1070,16 @@
       "name": "expo-deployment",
       "category": "Мобильные и компьютерные приложения",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Awesome Agent Skills"
+      "status": "related-upstream",
+      "sources": "OpenAI, Awesome Agent Skills",
+      "upstream": {
+        "folder": "ExpoSkills",
+        "source": "expo/skills",
+        "sha": "1223b9b2e3e2081f6728369472601990515d9c58",
+        "path": "plugins/expo/skills/eas-app-stores/SKILL.md",
+        "related": true,
+        "url": "https://github.com/expo/skills/blob/1223b9b2e3e2081f6728369472601990515d9c58/plugins/expo/skills/eas-app-stores/SKILL.md"
+      }
     },
     {
       "name": "expo-dev-client",
@@ -1115,22 +1180,45 @@
       "name": "upgrading-react-native",
       "category": "Мобильные и компьютерные приложения",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Awesome Agent Skills"
+      "status": "verified-path",
+      "sources": "OpenAI, Awesome Agent Skills",
+      "upstream": {
+        "folder": "CallstackSkills",
+        "source": "callstackincubator/agent-skills",
+        "sha": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4",
+        "path": "skills/upgrading-react-native/SKILL.md",
+        "url": "https://github.com/callstackincubator/agent-skills/blob/59e9d17446a248b21d86f078fcd0bd2d36db1ca4/skills/upgrading-react-native/SKILL.md"
+      }
     },
     {
       "name": "flutter-architecting-apps",
       "category": "Мобильные и компьютерные приложения",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Awesome Agent Skills"
+      "status": "related-upstream",
+      "sources": "OpenAI, Awesome Agent Skills",
+      "upstream": {
+        "folder": "FlutterSkills",
+        "source": "flutter/agent-plugins",
+        "sha": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+        "path": "skills/flutter-apply-architecture-best-practices/SKILL.md",
+        "related": true,
+        "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-apply-architecture-best-practices/SKILL.md"
+      }
     },
     {
       "name": "flutter-building-layouts",
       "category": "Мобильные и компьютерные приложения",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Awesome Agent Skills"
+      "status": "related-upstream",
+      "sources": "OpenAI, Awesome Agent Skills",
+      "upstream": {
+        "folder": "FlutterSkills",
+        "source": "flutter/agent-plugins",
+        "sha": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+        "path": "skills/flutter-build-responsive-layout/SKILL.md",
+        "related": true,
+        "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-build-responsive-layout/SKILL.md"
+      }
     },
     {
       "name": "flutter-building-plugins",
@@ -1150,8 +1238,16 @@
       "name": "flutter-testing-apps",
       "category": "Мобильные и компьютерные приложения",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Awesome Agent Skills"
+      "status": "related-upstream",
+      "sources": "OpenAI, Awesome Agent Skills",
+      "upstream": {
+        "folder": "FlutterSkills",
+        "source": "flutter/agent-plugins",
+        "sha": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+        "path": "skills/flutter-add-integration-test/SKILL.md",
+        "related": true,
+        "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-add-integration-test/SKILL.md"
+      }
     },
     {
       "name": "flutter-reducing-app-size",
@@ -1199,8 +1295,16 @@
       "name": "flutter-localizing-apps",
       "category": "Мобильные и компьютерные приложения",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Awesome Agent Skills"
+      "status": "related-upstream",
+      "sources": "OpenAI, Awesome Agent Skills",
+      "upstream": {
+        "folder": "FlutterSkills",
+        "source": "flutter/agent-plugins",
+        "sha": "ff6d472ee66dbed566c4500edee460c94fde0a02",
+        "path": "skills/flutter-setup-localization/SKILL.md",
+        "related": true,
+        "url": "https://github.com/flutter/agent-plugins/blob/ff6d472ee66dbed566c4500edee460c94fde0a02/skills/flutter-setup-localization/SKILL.md"
+      }
     },
     {
       "name": "flutter-adding-home-screen-widgets",
@@ -1631,29 +1735,57 @@
       "name": "terraform-style-guide",
       "category": "Серверы и DevOps",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills"
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "HashiCorpSkills",
+        "source": "hashicorp/agent-skills",
+        "sha": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+        "path": "plugins/terraform/skills/terraform-style-guide/SKILL.md",
+        "url": "https://github.com/hashicorp/agent-skills/blob/5e30fa5c867ba6777c37e4206babfd08049c396f/plugins/terraform/skills/terraform-style-guide/SKILL.md"
+      }
     },
     {
       "name": "terraform-test",
       "category": "Серверы и DevOps",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills"
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "HashiCorpSkills",
+        "source": "hashicorp/agent-skills",
+        "sha": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+        "path": "plugins/terraform/skills/terraform-test/SKILL.md",
+        "url": "https://github.com/hashicorp/agent-skills/blob/5e30fa5c867ba6777c37e4206babfd08049c396f/plugins/terraform/skills/terraform-test/SKILL.md"
+      }
     },
     {
       "name": "terraform-stacks",
       "category": "Серверы и DevOps",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills"
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "HashiCorpSkills",
+        "source": "hashicorp/agent-skills",
+        "sha": "5e30fa5c867ba6777c37e4206babfd08049c396f",
+        "path": "plugins/terraform/skills/terraform-stacks/SKILL.md",
+        "url": "https://github.com/hashicorp/agent-skills/blob/5e30fa5c867ba6777c37e4206babfd08049c396f/plugins/terraform/skills/terraform-stacks/SKILL.md"
+      }
     },
     {
       "name": "firebase-hosting-basics",
       "category": "Серверы и DevOps",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills"
+      "status": "verified-path",
+      "sources": "OpenAI, Vercel, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "FirebaseSkills",
+        "source": "firebase/agent-skills",
+        "sha": "2651897b88c2dd3313f4f1b348d46f42ec0b420f",
+        "path": "skills/firebase-hosting-basics/SKILL.md",
+        "url": "https://github.com/firebase/agent-skills/blob/2651897b88c2dd3313f4f1b348d46f42ec0b420f/skills/firebase-hosting-basics/SKILL.md"
+      }
     },
     {
       "name": "sentry",
@@ -1800,8 +1932,16 @@
       "name": "static-analysis",
       "category": "Безопасность",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Addy Osmani, Trail of Bits, Awesome Agent Skills"
+      "status": "related-upstream",
+      "sources": "OpenAI, Addy Osmani, Trail of Bits, Awesome Agent Skills",
+      "upstream": {
+        "folder": "TrailOfBitsSkills",
+        "source": "trailofbits/skills",
+        "sha": "149d7b21f4067765b82e67029730b42d228ef4b4",
+        "path": "plugins/static-analysis/skills/codeql/SKILL.md",
+        "related": true,
+        "url": "https://github.com/trailofbits/skills/blob/149d7b21f4067765b82e67029730b42d228ef4b4/plugins/static-analysis/skills/codeql/SKILL.md"
+      }
     },
     {
       "name": "differential-review",
@@ -1837,8 +1977,15 @@
       "name": "firebase-security-rules-auditor",
       "category": "Безопасность",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Addy Osmani, Trail of Bits, Awesome Agent Skills"
+      "status": "verified-path",
+      "sources": "OpenAI, Addy Osmani, Trail of Bits, Awesome Agent Skills",
+      "upstream": {
+        "folder": "FirebaseSkills",
+        "source": "firebase/agent-skills",
+        "sha": "2651897b88c2dd3313f4f1b348d46f42ec0b420f",
+        "path": "skills/firebase-security-rules-auditor/SKILL.md",
+        "url": "https://github.com/firebase/agent-skills/blob/2651897b88c2dd3313f4f1b348d46f42ec0b420f/skills/firebase-security-rules-auditor/SKILL.md"
+      }
     },
     {
       "name": "PromptMaster",
@@ -2066,15 +2213,30 @@
       "name": "agents-sdk",
       "category": "ИИ и агенты",
       "type": "community",
-      "status": "unresolved",
-      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills"
+      "status": "verified-path",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills",
+      "upstream": {
+        "folder": "CloudflareSkills",
+        "source": "cloudflare/skills",
+        "sha": "47dfc2ce969bf62acf8bc231198ade4bb02712e0",
+        "path": "skills/agents-sdk/SKILL.md",
+        "url": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/SKILL.md"
+      }
     },
     {
       "name": "hugging-face-model-trainer",
       "category": "ИИ и агенты",
       "type": "community",
-      "status": "unresolved",
-      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills"
+      "status": "related-upstream",
+      "sources": "Anthropic, OpenAI, Superpowers, Awesome Agent Skills",
+      "upstream": {
+        "folder": "HuggingFaceSkills",
+        "source": "huggingface/skills",
+        "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2",
+        "path": "skills/trl-training/SKILL.md",
+        "related": true,
+        "url": "https://github.com/huggingface/skills/blob/b76dfd959d2b2efdd4ccd385df702a962b659cf2/skills/trl-training/SKILL.md"
+      }
     },
     {
       "name": "hugging-face-evaluation",
@@ -2288,8 +2450,16 @@
       "name": "remotion",
       "category": "Изображения, видео и аудио",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Anthropic, Awesome Agent Skills"
+      "status": "related-upstream",
+      "sources": "OpenAI, Anthropic, Awesome Agent Skills",
+      "upstream": {
+        "folder": "RemotionSkills",
+        "source": "remotion-dev/skills",
+        "sha": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+        "path": "skills/remotion-best-practices/SKILL.md",
+        "related": true,
+        "url": "https://github.com/remotion-dev/skills/blob/10b5cd071dbddba63e0cf14f651a0dea529eae53/skills/remotion-best-practices/SKILL.md"
+      }
     },
     {
       "name": "AutoDocumentation",
@@ -2383,8 +2553,16 @@
       "name": "doc",
       "category": "Документы и офис",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills"
+      "status": "related-upstream",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/docx/SKILL.md",
+        "related": true,
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx/SKILL.md"
+      }
     },
     {
       "name": "slides",
@@ -2404,8 +2582,16 @@
       "name": "spreadsheet",
       "category": "Документы и офис",
       "type": "community",
-      "status": "unresolved",
-      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills"
+      "status": "related-upstream",
+      "sources": "OpenAI, Anthropic, Addy Osmani, Awesome Agent Skills",
+      "upstream": {
+        "folder": "AnthropicSkills",
+        "source": "anthropics/skills",
+        "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+        "path": "skills/xlsx/SKILL.md",
+        "related": true,
+        "url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/xlsx/SKILL.md"
+      }
     },
     {
       "name": "doc-coauthoring",
@@ -2810,6 +2996,61 @@
       "folder": "HuggingFaceSkills",
       "source": "huggingface/skills",
       "sha": "b76dfd959d2b2efdd4ccd385df702a962b659cf2"
+    },
+    {
+      "folder": "FlutterSkills",
+      "source": "flutter/agent-plugins",
+      "sha": "ff6d472ee66dbed566c4500edee460c94fde0a02"
+    },
+    {
+      "folder": "AngularSkills",
+      "source": "angular/skills",
+      "sha": "328f35b2343f7f5fd1fc5a623c976de2a1ca4e79"
+    },
+    {
+      "folder": "HashiCorpSkills",
+      "source": "hashicorp/agent-skills",
+      "sha": "5e30fa5c867ba6777c37e4206babfd08049c396f"
+    },
+    {
+      "folder": "FirebaseSkills",
+      "source": "firebase/agent-skills",
+      "sha": "2651897b88c2dd3313f4f1b348d46f42ec0b420f"
+    },
+    {
+      "folder": "CloudflareSkills",
+      "source": "cloudflare/skills",
+      "sha": "47dfc2ce969bf62acf8bc231198ade4bb02712e0"
+    },
+    {
+      "folder": "RemotionSkills",
+      "source": "remotion-dev/skills",
+      "sha": "10b5cd071dbddba63e0cf14f651a0dea529eae53"
+    },
+    {
+      "folder": "PostgresSkills",
+      "source": "neondatabase/postgres-skills",
+      "sha": "02cbe6d880f35ad2fbbbff3cec42fa12057e011c"
+    },
+    {
+      "folder": "NeonSkills",
+      "source": "neondatabase/agent-skills",
+      "sha": "c8a07aa24151d9bfec2013702360e84607be50e0"
+    },
+    {
+      "folder": "MongoDBSkills",
+      "source": "mongodb/agent-skills",
+      "sha": "967cbea1a51e6b9387304e1e88ebf57151207c70"
+    },
+    {
+      "folder": "RedisSkills",
+      "source": "redis/agent-skills",
+      "sha": "74708dab4b3f81a9845803c3f642a4f7d443af69"
+    },
+    {
+      "folder": "CallstackSkills",
+      "source": "callstackincubator/agent-skills",
+      "sha": "59e9d17446a248b21d86f078fcd0bd2d36db1ca4"
     }
   ]
 }

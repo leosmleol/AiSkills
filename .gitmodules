@@ -34,3 +34,37 @@
 [submodule "HuggingFaceSkills"]
 	path = HuggingFaceSkills
 	url = https://github.com/huggingface/skills.git
+
+[submodule "FlutterSkills"]
+	path = FlutterSkills
+	url = https://github.com/flutter/agent-plugins.git
+[submodule "AngularSkills"]
+	path = AngularSkills
+	url = https://github.com/angular/skills.git
+[submodule "HashiCorpSkills"]
+	path = HashiCorpSkills
+	url = https://github.com/hashicorp/agent-skills.git
+[submodule "FirebaseSkills"]
+	path = FirebaseSkills
+	url = https://github.com/firebase/agent-skills.git
+[submodule "CloudflareSkills"]
+	path = CloudflareSkills
+	url = https://github.com/cloudflare/skills.git
+[submodule "RemotionSkills"]
+	path = RemotionSkills
+	url = https://github.com/remotion-dev/skills.git
+[submodule "PostgresSkills"]
+	path = PostgresSkills
+	url = https://github.com/neondatabase/postgres-skills.git
+[submodule "NeonSkills"]
+	path = NeonSkills
+	url = https://github.com/neondatabase/agent-skills.git
+[submodule "MongoDBSkills"]
+	path = MongoDBSkills
+	url = https://github.com/mongodb/agent-skills.git
+[submodule "RedisSkills"]
+	path = RedisSkills
+	url = https://github.com/redis/agent-skills.git
+[submodule "CallstackSkills"]
+	path = CallstackSkills
+	url = https://github.com/callstackincubator/agent-skills.git

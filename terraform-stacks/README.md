@@ -1,3 +1,9 @@
 # terraform-stacks
 
-Кандидат из первоначального каталога. Точный актуальный первоисточник не подтверждён. Не установлен. Для поиска используйте [список коллекций](../COMMUNITY.md) и [skills.sh](https://skills.sh). Проверьте происхождение, лицензию и содержимое перед установкой. Этот файл не является SKILL.md.
+Путь в дереве первоисточника подтверждён.
+
+- [Оригинальный SKILL.md](https://github.com/hashicorp/agent-skills/blob/5e30fa5c867ba6777c37e4206babfd08049c396f/plugins/terraform/skills/terraform-stacks/SKILL.md)
+- [Коллекция в корне](../HashiCorpSkills)
+- Локальный путь после инициализации submodules: `../HashiCorpSkills/plugins/terraform/skills/terraform-stacks/SKILL.md`
+
+Перед установкой изучите лицензию, SKILL.md и вспомогательные файлы. Содержимое не проверено на безопасность и совместимость. Этот README — указатель, не копия скилла.
